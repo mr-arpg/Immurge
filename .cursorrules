@@ -1,0 +1,7 @@
+Use Kotlin with Jetpack Compose for UI.
+Follow Clean Architecture principles (Data, Domain, UI layers).
+Use Material Design 3 with a strict Dark Mode theme.
+Preferred Libraries: Room (Database), Hilt (Dependency Injection), ViewModel.
+Focus on building a highly responsive, minimalist, and functional tool.
+Code should be concise, well-commented, and robust.
+The app's purpose is "Immerging urges and Behavioral Conditioning".
